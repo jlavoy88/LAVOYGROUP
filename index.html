@@ -3,21 +3,21 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Private Consultation &mdash; LAVOY GROUP</title>
-<meta name="description" content="Book a one-on-one futures trading consultation with LAVOY GROUP.">
+<title>LAVOY GROUP &mdash; Independent Proprietary Trading</title>
+<meta name="description" content="LAVOY GROUP is an independent proprietary trading business trading U.S. futures markets. Est. 2019, Florida.">
 <meta name="theme-color" content="#0B0B0B">
 
-<link rel="preload" as="font" type="font/woff2" href="../fonts/gotham-black.woff2" crossorigin>
-<link rel="preload" as="font" type="font/woff2" href="../fonts/schibsted-400.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/gotham-black.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/schibsted-400.woff2" crossorigin>
 <style>
-@font-face{font-family:'Gotham Black';src:url('../fonts/gotham-black.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
-@font-face{font-family:'Archivo Black';src:url('../fonts/archivo-black.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:'Schibsted Grotesk';src:url('../fonts/schibsted-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:'Schibsted Grotesk';src:url('../fonts/schibsted-500.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
-@font-face{font-family:'Schibsted Grotesk';src:url('../fonts/schibsted-700.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
-@font-face{font-family:'Martian Mono';src:url('../fonts/martian-mono-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:'Martian Mono';src:url('../fonts/martian-mono-700.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
-@font-face{font-family:'Chivo';src:url('../fonts/chivo-900.woff2') format('woff2');font-weight:900;font-style:normal;font-display:swap}
+@font-face{font-family:'Gotham Black';src:url('fonts/gotham-black.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:'Archivo Black';src:url('fonts/archivo-black.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Schibsted Grotesk';src:url('fonts/schibsted-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Schibsted Grotesk';src:url('fonts/schibsted-500.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Schibsted Grotesk';src:url('fonts/schibsted-700.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Martian Mono';src:url('fonts/martian-mono-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Martian Mono';src:url('fonts/martian-mono-700.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Chivo';src:url('fonts/chivo-900.woff2') format('woff2');font-weight:900;font-style:normal;font-display:swap}
 /* ==================================================================
    LAVOY GROUP — TRLM-INSPIRED PREVIEW · GRAPHIC ONLY (no photography)
    Type set: Editorial desk (B2)
@@ -423,28 +423,29 @@ td b{color:var(--green-deep)}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
+/* single-page: Contact button stays visible on mobile, no hamburger */
+@media (max-width:820px){.nav-right{display:flex}.nav .contact{padding:10px 16px}}
 </style>
 </head>
 <body>
 
 <header id="hdr">
   <div class="wrap nav">
-    <a class="brand" href="../" aria-label="LAVOY GROUP home">
+    <a class="brand" href="#top" aria-label="LAVOY GROUP">
       <svg class="brand-mark" viewBox="0 0 640 320.33" aria-hidden="true"><g fill="none" stroke="#0D5E04" stroke-width="120"><polyline points="60 0 60 260.11 420 260.11 420 80.11 240 80.11"/><polyline points="580 320.33 580 60.11 220 60.11 220 240.11 400 240.11"/></g></svg>
       <span class="brand-name">LAVOY GROUP</span>
     </a>
     <div class="nav-end">
-      <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false">&#9776;</button>
       <nav class="nav-right" id="navRight">
-        <a class="navlink" href="../">Home</a>
-        <a class="navlink" href="../education/">Education</a>
-        <a class="navlink cta" href="../#contact">Contact</a>
+        <a class="contact" href="#contact">Contact</a>
       </nav>
     </div>
   </div>
 </header>
 
-<section class="hero short" id="top">
+<a id="top"></a>
+
+<section class="hero tall">
   <svg class="hero-mark" viewBox="-30 -30 700 380" fill="none" aria-hidden="true">
     <polyline points="60 0 60 260.11 420 260.11 420 80.11 240 80.11" stroke="#1E7C0A" stroke-width="120" opacity=".48"/>
     <polyline points="580 320.33 580 60.11 220 60.11 220 240.11 400 240.11" stroke="#E0A526" stroke-width="120" opacity=".17"/>
@@ -459,107 +460,112 @@ td b{color:var(--green-deep)}
   <div class="hero-grid"></div>
   <div class="hero-scan"></div>
   <div class="hero-fade"></div>
-  <svg class="regmark" style="right:44px;top:112px" viewBox="0 0 68 68" aria-hidden="true"><g stroke="#EFE7D6" stroke-width="2.6" fill="none"><line x1="34" y1="2" x2="34" y2="66"/><line x1="2" y1="34" x2="66" y2="34"/><circle cx="34" cy="34" r="19"/></g></svg>
+  <svg class="regmark" style="right:44px;top:120px" viewBox="0 0 68 68" aria-hidden="true"><g stroke="#EFE7D6" stroke-width="2.6" fill="none"><line x1="34" y1="2" x2="34" y2="66"/><line x1="2" y1="34" x2="66" y2="34"/><circle cx="34" cy="34" r="19"/></g></svg>
   <div class="wrap">
-    <span class="eyebrow on-dark">One&ndash;on&ndash;One &middot; $424 / hour</span>
-    <h1>Private Consultation</h1>
-    <p class="lead">Pick how many hours you want, tell me what you&rsquo;d like to work on, and I&rsquo;ll come back to you personally with available times and an invoice. Nothing is charged on this page.</p>
+    <span class="eyebrow on-dark">Est. 2019 &middot; Florida, United States</span>
+    <h1>Independent proprietary trading</h1>
+    <p class="lead">LAVOY GROUP trades U.S. futures markets using systems developed in-house.</p>
+    <div class="cta">
+      <a class="btn btn-ghost on-dark" href="#contact">Get in touch &raquo;</a>
+    </div>
   </div>
+  <div class="scrollcue">Scroll</div>
 </section>
 
 <div class="colorbar"><span class="c1"></span><span class="c2"></span><span class="c3"></span><span class="c4"></span></div>
 
-<section class="book" id="book">
+<section class="stats">
+  <div class="wrap">
+    <div class="statgrid">
+      <div class="stat"><div class="k">2019</div><div class="l">Established</div></div>
+      <div class="stat"><div class="k">Futures</div><div class="l">U.S. futures markets</div></div>
+      <div class="stat"><div class="k">In-house</div><div class="l">Systems &amp; tooling</div></div>
+    </div>
+  </div>
+  <div class="termstrip"><div class="wrap">&gt; Independent proprietary trading &middot; U.S. futures &middot; Florida, United States</div></div>
+</section>
+
+<section class="statement">
   <div class="halftone"></div>
-  <div class="wrap bgrid">
+  <div class="wrap">
+    <span class="eyebrow on-dark">The Business</span>
+    <p class="big">An <em>independent</em> trading business, built on its own systems, its own research and its own discipline.</p>
+  </div>
+</section>
+
+<section class="feature">
+  <div class="wrap fgrid">
+    <div class="ftext">
+      <span class="eyebrow">Execution</span>
+      <h2>Proprietary systems</h2>
+      <p>Every position follows rules developed, tested and refined in-house. Entries, exits and risk are set before the trade is placed, not during it.</p>
+      <div class="chips">
+        <span class="chip">Rules-based</span>
+        <span class="chip">Defined risk</span>
+        <span class="chip">Multi-market</span>
+      </div>
+    </div>
+    <div class="fpanel">
+      <div class="gpanel">
+        <svg class="pmark" viewBox="-30 -30 700 380" fill="none" aria-hidden="true"><polyline points="60 0 60 260.11 420 260.11 420 80.11 240 80.11" stroke="#1E7C0A" stroke-width="120" opacity=".55"/><polyline points="580 320.33 580 60.11 220 60.11 220 240.11 400 240.11" stroke="#E0A526" stroke-width="120" opacity=".22"/><polyline points="60 0 60 260.11 420 260.11 420 80.11 240 80.11" stroke="#3DF07B" stroke-width="3" opacity=".6"/><polyline points="580 320.33 580 60.11 220 60.11 220 240.11 400 240.11" stroke="#E0A526" stroke-width="3" opacity=".6"/></svg>
+        <div class="pgrid"></div>
+        <div class="pidx">01</div>
+        <div class="ptag">Systems</div>
+        <div class="pbar"><div class="colorbar"><span class="c1"></span><span class="c2"></span><span class="c3"></span><span class="c4"></span></div></div>
+      </div>
+      <div class="fcap">Execution &middot; Rules-based</div>
+    </div>
+  </div>
+</section>
+
+<section class="feature alt rev">
+  <div class="wrap fgrid">
+    <div class="ftext">
+      <span class="eyebrow">Research</span>
+      <h2>Built in-house</h2>
+      <p>We build our own software for market data, session preparation and risk. The tools behind the desk are made for the desk, and nothing is outsourced.</p>
+      <div class="chips">
+        <span class="chip">Market data</span>
+        <span class="chip">Session prep</span>
+        <span class="chip">Risk tooling</span>
+      </div>
+    </div>
+    <div class="fpanel">
+      <div class="gpanel light">
+        <svg class="pmark" viewBox="-30 -30 700 380" fill="none" aria-hidden="true"><polyline points="60 0 60 260.11 420 260.11 420 80.11 240 80.11" stroke="#0D5E04" stroke-width="120" opacity=".30"/><polyline points="580 320.33 580 60.11 220 60.11 220 240.11 400 240.11" stroke="#0B0B0B" stroke-width="120" opacity=".14"/><polyline points="60 0 60 260.11 420 260.11 420 80.11 240 80.11" stroke="#0D5E04" stroke-width="3" opacity=".55"/><polyline points="580 320.33 580 60.11 220 60.11 220 240.11 400 240.11" stroke="#0B0B0B" stroke-width="3" opacity=".34"/></svg>
+        <div class="pgrid"></div>
+        <div class="pidx">02</div>
+        <div class="ptag">Tooling</div>
+        <div class="pbar"><div class="colorbar"><span class="c1"></span><span class="c2"></span><span class="c3"></span><span class="c4"></span></div></div>
+      </div>
+      <div class="fcap">Research &middot; Software</div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact-sec">
+  <div class="halftone-l"></div>
+  <div class="wrap cgrid">
     <div>
-<form class="cform" id="bform" novalidate>
+      <span class="eyebrow">Contact</span>
+      <h2>General inquiries</h2>
+      <p class="sub">For business or general inquiries, send a note and it comes straight to the desk.</p>
+      <div class="loc">Florida &middot; United States</div>
+    </div>
+    <form class="cform" id="cform" novalidate>
       <!-- Web3Forms delivery — key below routes submissions to jorge@lavoygroup.com -->
       <input type="hidden" name="access_key" id="access_key" value="d8c58c8e-a972-4dd0-aa58-a1d3a2b39675">
-      <input type="hidden" name="from_name" value="LAVOY GROUP — Consultation Request">
-      <input type="hidden" name="subject" id="mailsubject" value="New consultation request">
-      <input type="hidden" name="Total" id="total_hidden" value="$424.00">
-      <input type="hidden" name="Hourly rate" value="$424.00">
-      <!-- honeypot: bots fill this, humans never see it -->
+      <input type="hidden" name="from_name" value="LAVOY GROUP — Website Contact">
       <div class="hp"><label for="botcheck">Leave this empty</label><input type="checkbox" name="botcheck" id="botcheck" tabindex="-1" autocomplete="off"></div>
-
       <div class="frow">
-        <div class="field"><label for="bname">Full name *</label><input id="bname" name="Name" type="text" autocomplete="name" required></div>
-        <div class="field"><label for="bemail">Email *</label><input id="bemail" name="Email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="cname">Name</label><input id="cname" name="Name" type="text" autocomplete="name" required></div>
+        <div class="field"><label for="cemail">Email</label><input id="cemail" name="Email" type="email" autocomplete="email" required></div>
       </div>
-
-      <div class="frow">
-        <div class="field"><label for="bphone">Phone / WhatsApp</label><input id="bphone" name="Phone" type="tel" autocomplete="tel"></div>
-        <div class="field"><label for="btz">Time zone / country</label><input id="btz" name="Time zone" type="text" placeholder="e.g. Miami, EST"></div>
-      </div>
-
-      <div class="field">
-        <label for="bhours">How many hours? *</label>
-        <div class="hours">
-          <button type="button" id="hminus" aria-label="One hour less">&minus;</button>
-          <input id="bhours" name="Hours" type="number" min="1" max="20" step="1" value="1" inputmode="numeric" aria-label="Number of hours">
-          <button type="button" id="hplus" aria-label="One hour more">+</button>
-        </div>
-        <span class="hint">One to twenty hours. Multiple hours can be split across separate sessions &mdash; just say so in the comments.</span>
-      </div>
-
-      <div class="total" aria-live="polite">
-        <div>
-          <div class="lbl">Estimated total</div>
-          <div class="calc" id="calcline">1 hour &times; $424.00</div>
-        </div>
-        <div class="amt" id="amt">$424</div>
-      </div>
-
-      <div class="field">
-        <label for="btopic">Main focus</label>
-        <select id="btopic" name="Focus">
-          <option value="Not sure yet / general">Not sure yet &mdash; general session</option>
-          <option value="Market structure &amp; levels">Market structure &amp; levels</option>
-          <option value="Trade / session review">Trade &amp; session review</option>
-          <option value="Risk management &amp; sizing">Risk management &amp; sizing</option>
-          <option value="Execution &amp; platform setup">Execution &amp; platform setup</option>
-          <option value="Building a trading routine">Building a trading routine</option>
-          <option value="Other (see comments)">Other &mdash; see my comments</option>
-        </select>
-      </div>
-
-      <div class="field">
-        <label for="bexp">Experience level</label>
-        <select id="bexp" name="Experience">
-          <option value="Complete beginner">Complete beginner</option>
-          <option value="Some experience, not consistent">Some experience, not consistent</option>
-          <option value="Trading actively, want to improve">Trading actively, want to improve</option>
-          <option value="Funded / prop account">Funded or prop account</option>
-        </select>
-      </div>
-
-      <div class="field">
-        <label for="bavail">Preferred days / times</label>
-        <input id="bavail" name="Availability" type="text" placeholder="e.g. weekday mornings, after 6pm ET">
-      </div>
-
-      <div class="field">
-        <label for="bmsg">Comments &mdash; what do you want to work on? *</label>
-        <textarea id="bmsg" name="Comments" rows="6" required placeholder="Tell me where you are and what you want out of the session. The more specific, the more we get done."></textarea>
-      </div>
-
-      <button type="submit" class="btn" id="bsubmit">Send request</button>
+      <div class="field"><label for="csubject">Subject</label><input id="csubject" name="subject" type="text"></div>
+      <div class="field"><label for="cmsg">Message</label><textarea id="cmsg" name="Message" rows="5" required></textarea></div>
+      <button type="submit" class="btn" id="csubmit">Send message</button>
       <p class="fnote" id="fnote" role="status"></p>
     </form>
-    </div>
-    <aside class="aside">
-      <span class="eyebrow">Rate</span>
-      <div class="rate">$424<span>Per hour</span></div>
-      <div class="divider"></div>
-      <span class="eyebrow">Good to know</span>
-      <h3>Before you book</h3>
-<ul class="finelist">
-      <li>Nothing is charged on this page. You&rsquo;ll receive an invoice only after we agree on a time.</li>
-      <li>Payment is due before the session begins. Reschedule free with 24 hours&rsquo; notice.</li>
-      <li>Sessions are education and analysis only &mdash; I do not manage money or place trades for clients.</li>
-    </ul>
-    </aside>
   </div>
 </section>
 
@@ -572,130 +578,50 @@ td b{color:var(--green-deep)}
           <svg viewBox="0 0 640 320.33" style="height:28px;width:auto;display:block" role="img" aria-label="LAVOY GROUP"><g fill="none" stroke="#0D5E04" stroke-width="120"><polyline points="60 0 60 260.11 420 260.11 420 80.11 240 80.11"/><polyline points="580 320.33 580 60.11 220 60.11 220 240.11 400 240.11"/></g></svg>
           <span class="fname">LAVOY GROUP</span>
         </div>
-        <div class="foot-tag">Proprietary futures trading<br>Gold (GC) &middot; Est. 2019<br>Florida &middot; United States</div>
+        <div class="foot-tag">Independent proprietary trading<br>U.S. futures &middot; Est. 2019<br>Florida &middot; United States</div>
       </div>
       <div class="fcol">
         <h5>Site</h5>
-        <a href="../">Home</a>
-        <a href="../education/">Education</a>
-        <a href="./">Consulting</a>
+        <a href="#top">Home</a>
+        <a href="#contact">Contact</a>
       </div>
       <div class="fcol">
-        <h5>Get started</h5>
-        <a href="../education/">Free course</a>
-        <a href="#book">Book a session</a>
+        <h5>Legal</h5>
+        <a href="#disclaimer">Disclaimer</a>
       </div>
     </div>
-    <p class="fdisc">LAVOY GROUP provides market analysis and conducts proprietary futures trading. All content is for informational and educational purposes only and does not constitute personalized investment advice, a recommendation, or an offer or solicitation to buy or sell any security, future, or financial instrument. Trading futures involves substantial risk of loss and is not suitable for every investor. Past performance is not indicative of future results.</p>
+    <p class="fdisc" id="disclaimer">LAVOY GROUP is an independent proprietary trading business. It does not manage or solicit funds for others, accept clients or investors, or provide investment advice, recommendations, trading signals or trading services. Nothing on this site is an offer or solicitation to buy or sell any security, future or financial instrument. Trading futures involves substantial risk of loss.</p>
     <p class="copy">&copy; <span id="yr"></span> LAVOY GROUP. All rights reserved.</p>
   </div>
 </footer>
 
-
-
 <script>
-const menuBtn=document.getElementById('menuBtn'),navRight=document.getElementById('navRight');
-menuBtn.onclick=()=>{const o=navRight.classList.toggle('show');menuBtn.setAttribute('aria-expanded',o);};
-navRight.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navRight.classList.remove('show');menuBtn.setAttribute('aria-expanded','false');}));
+document.getElementById('yr').textContent=new Date().getFullYear();
 const hdr=document.getElementById('hdr')||document.querySelector('header');
 const onScroll=()=>hdr.classList.toggle('scrolled',window.scrollY>12);
 onScroll();window.addEventListener('scroll',onScroll,{passive:true});
-
-(function(){
-  var RATE = 424, MIN = 1, MAX = 20;
-
-  document.getElementById('yr').textContent = new Date().getFullYear();
-
-  var hours = document.getElementById('bhours');
-  var minus = document.getElementById('hminus');
-  var plus  = document.getElementById('hplus');
-  var amt   = document.getElementById('amt');
-  var calc  = document.getElementById('calcline');
-  var totalHidden = document.getElementById('total_hidden');
-  var subject = document.getElementById('mailsubject');
-  var form   = document.getElementById('bform');
-  var note   = document.getElementById('fnote');
-  var submit = document.getElementById('bsubmit');
-  var fName  = document.getElementById('bname');
-  var fEmail = document.getElementById('bemail');
-  var fMsg   = document.getElementById('bmsg');
-
-  function money(n){
-    return '$' + n.toLocaleString('en-US', {minimumFractionDigits:0, maximumFractionDigits:0});
-  }
-  function clampHours(){
-    var v = parseInt(hours.value, 10);
-    if (isNaN(v)) v = MIN;
-    if (v < MIN) v = MIN;
-    if (v > MAX) v = MAX;
-    return v;
-  }
-  function render(){
-    var h = clampHours();
-    if (String(h) !== hours.value) hours.value = h;
-    var total = h * RATE;
-    amt.textContent = money(total);
-    calc.textContent = h + (h === 1 ? ' hour' : ' hours') + ' × $424.00';
-    totalHidden.value = '$' + total.toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2});
-    subject.value = 'Consultation request — ' + h + (h === 1 ? ' hour' : ' hours') + ' (' + money(total) + ')';
-    minus.disabled = (h <= MIN);
-    plus.disabled  = (h >= MAX);
-  }
-
-  minus.addEventListener('click', function(){ hours.value = clampHours() - 1; render(); });
-  plus .addEventListener('click', function(){ hours.value = clampHours() + 1; render(); });
-  hours.addEventListener('input', function(){
-    if (hours.value !== '') amt.textContent = money(Math.max(0, (parseInt(hours.value,10) || 0) * RATE));
-  });
-  hours.addEventListener('change', render);
-  hours.addEventListener('blur', render);
-  render();
-
-  form.addEventListener('submit', function(e){
-    e.preventDefault();
-    note.className = 'fnote';
-
-    var name = fName.value.trim(), email = fEmail.value.trim(), msg = fMsg.value.trim();
-
-    if (!name || !email || !msg) {
-      note.textContent = 'Please fill in your name, email, and what you want to work on.';
-      note.classList.add('err');
-      return;
-    }
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
-      note.textContent = 'That email address doesn’t look right — please check it.';
-      note.classList.add('err');
-      return;
-    }
-    render();
-
-    submit.disabled = true;
-    submit.textContent = 'Sending…';
-    note.textContent = '';
-
-    fetch('https://api.web3forms.com/submit', {
-      method: 'POST',
-      headers: {'Content-Type':'application/json', 'Accept':'application/json'},
-      body: JSON.stringify(Object.fromEntries(new FormData(form).entries()))
-    })
-    .then(function(r){ return r.json(); })
-    .then(function(data){
-      if (!data.success) throw new Error(data.message || 'Send failed');
-      form.reset();
-      hours.value = 1;
-      render();
-      note.textContent = 'Request sent. I’ll reply personally, usually within one business day.';
-      note.classList.add('ok');
-      submit.textContent = 'Sent ✓';
-    })
-    .catch(function(){
-      note.textContent = 'Something went wrong sending that. Please try again in a moment.';
-      note.classList.add('err');
-      submit.disabled = false;
-      submit.textContent = 'Send request';
-    });
-  });
-})();
+const cform=document.getElementById('cform'),fnote=document.getElementById('fnote'),
+      csubmit=document.getElementById('csubmit'),
+      cname=document.getElementById('cname'),cemail=document.getElementById('cemail'),
+      csubject=document.getElementById('csubject'),cmsg=document.getElementById('cmsg');
+cform.addEventListener('submit',e=>{
+  e.preventDefault();
+  fnote.className='fnote';
+  const name=cname.value.trim(),email=cemail.value.trim(),msg=cmsg.value.trim();
+  if(!name||!email||!msg){fnote.textContent='Please fill in your name, email, and message.';fnote.classList.add('err');return;}
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){fnote.textContent='That email address doesn\u2019t look right \u2014 please check it.';fnote.classList.add('err');return;}
+  if(!csubject.value.trim()) csubject.value='Inquiry from '+name;
+  csubmit.disabled=true;csubmit.textContent='Sending\u2026';fnote.textContent='';
+  fetch('https://api.web3forms.com/submit',{method:'POST',
+    headers:{'Content-Type':'application/json','Accept':'application/json'},
+    body:JSON.stringify(Object.fromEntries(new FormData(cform).entries()))})
+  .then(r=>r.json()).then(data=>{
+    if(!data.success) throw new Error(data.message||'Send failed');
+    cform.reset();fnote.textContent='Message sent. I\u2019ll get back to you shortly.';
+    fnote.classList.add('ok');csubmit.textContent='Sent \u2713';})
+  .catch(()=>{fnote.textContent='Something went wrong sending that. Please try again in a moment.';
+    fnote.classList.add('err');csubmit.disabled=false;csubmit.textContent='Send message';});
+});
 </script>
 </body>
 </html>
